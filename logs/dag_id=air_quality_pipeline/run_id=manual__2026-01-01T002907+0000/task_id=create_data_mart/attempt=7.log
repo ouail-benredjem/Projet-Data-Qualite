@@ -1,0 +1,12 @@
+{"timestamp":"2026-01-01T00:54:18.495456Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-01-01T00:54:18.497139Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_air_quality.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-01-01T00:54:18.556472Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/dag_air_quality.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-01-01T00:54:18.587850Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-01-01T00:54:18.588450Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-01-01T00:54:18.589201Z","level":"info","event":"Current task name:create_data_mart","logger":"task.stdout"}
+{"timestamp":"2026-01-01T00:54:18.589839Z","level":"info","event":"Dag name:air_quality_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-01-01T00:54:18.620853Z","level":"info","event":"Tables de Data Mart créées pour chaque ville","logger":"root","filename":"dag_air_quality.py","lineno":179}
+{"timestamp":"2026-01-01T00:54:18.622201Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":217}
+{"timestamp":"2026-01-01T00:54:18.650282Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-01-01T00:54:18.650835Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-01-01T00:54:18.651698Z","level":"info","event":"Task operator:<Task(PythonOperator): create_data_mart>","logger":"task.stdout"}

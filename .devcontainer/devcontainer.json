@@ -1,0 +1,10 @@
+{
+    "name": "Airflow Data Quality",
+    "dockerComposeFile": [
+        "../docker-compose.yaml"
+    ],
+    "service": "airflow-scheduler",
+    "workspaceFolder": "/opt/airflow",
+    "shutdownAction": "stopCompose"
+}</content>
+<parameter name="filePath">c:\Users\LENOVO\projet_data_quality\.devcontainer\devcontainer.json
